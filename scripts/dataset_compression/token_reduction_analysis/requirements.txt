@@ -1,0 +1,6 @@
+# Token-reduction analysis deps.
+datasets>=2.0      # streams the source dataset lewiswatson/Frame2KG-YC2 (uses HF cache)
+tokenizers>=0.15   # loads the supplied trained tokenizer.json files directly
+tiktoken>=0.5      # cl100k_base reference tokenizer
+pyarrow>=14.0      # reads the converted CT parquet dirs offline (ablation_savings.py)
+tqdm

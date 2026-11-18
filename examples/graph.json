@@ -1,0 +1,17 @@
+{
+  "nodes": [
+    {
+      "id": "bowl1",
+      "label": "mixing bowl",
+      "location": "0.08,0.39,0.94,0.82,0.85",
+      "attributes": {"appearance": "white ceramic", "size": "large"}
+    },
+    {
+      "id": "countertop1",
+      "label": "countertop",
+      "location": "0.0,0.35,1.0,1.0,0.9",
+      "attributes": {}
+    }
+  ],
+  "edges": [{"source": "bowl1", "predicate": "on", "target": "countertop1"}]
+}

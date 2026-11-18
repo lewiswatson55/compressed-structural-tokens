@@ -1,0 +1,20 @@
+{
+  "status": "descriptive_metadata_only",
+  "dataset": "Frame2KG-YC2",
+  "main_split_graphs_retained": 18673,
+  "main_split_rows_dropped": 45,
+  "validation_dev_frames": 100,
+  "test_frames": 2849,
+  "test_videos": 25,
+  "token_count_rows": 18773,
+  "ct_added_tokens": 14,
+  "ct_tokens_registered_as_special": false,
+  "ct_terminator": "<|end_graph|>",
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": null,
+  "max_generation_tokens": null,
+  "decoder_quantisations": ["F16", "Q8_0", "Q6_K", "Q5_K_M", "Q5_K_S", "Q4_K_M", "Q4_K_S", "IQ4_XS", "Q3_K_L", "Q3_K_M", "Q3_K_S", "Q2_K"],
+  "lm_studio_version": "0.4.16 (Build 2)",
+  "lm_studio_llama_cpp_runtime": "v2.23.1",
+  "llama_cpp_commit": "7c158fbb4aec1bdc9c81d6ca0e785139f4826fae"
+}

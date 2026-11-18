@@ -1,0 +1,238 @@
+{
+  "source": "Main paper, Table 3",
+  "status": "transcribed_reported_results_not_reproduced",
+  "model": "Qwen3.5-2B",
+  "test_frames": 2849,
+  "gpu": "NVIDIA RTX 3090 Ti",
+  "runtime": "LM Studio / llama.cpp",
+  "results": [
+    {
+      "quantisation": "F16",
+      "ct": {
+        "node_f1": 0.612,
+        "edge_f1": 0.221,
+        "graph_f1": 0.417,
+        "validity_percent": 99.9,
+        "conformity_percent": 99.8,
+        "median_seconds_per_frame": 2.05
+      },
+      "json": {
+        "node_f1": 0.6,
+        "edge_f1": 0.209,
+        "graph_f1": 0.405,
+        "validity_percent": 99.6,
+        "conformity_percent": 99.5,
+        "median_seconds_per_frame": 2.13
+      }
+    },
+    {
+      "quantisation": "Q8_0",
+      "ct": {
+        "node_f1": 0.609,
+        "edge_f1": 0.223,
+        "graph_f1": 0.416,
+        "validity_percent": 100.0,
+        "conformity_percent": 99.8,
+        "median_seconds_per_frame": 1.67
+      },
+      "json": {
+        "node_f1": 0.595,
+        "edge_f1": 0.207,
+        "graph_f1": 0.401,
+        "validity_percent": 99.7,
+        "conformity_percent": 99.6,
+        "median_seconds_per_frame": 1.72
+      }
+    },
+    {
+      "quantisation": "Q6_K",
+      "ct": {
+        "node_f1": 0.616,
+        "edge_f1": 0.231,
+        "graph_f1": 0.424,
+        "validity_percent": 100.0,
+        "conformity_percent": 99.8,
+        "median_seconds_per_frame": 1.57
+      },
+      "json": {
+        "node_f1": 0.597,
+        "edge_f1": 0.21,
+        "graph_f1": 0.404,
+        "validity_percent": 99.7,
+        "conformity_percent": 99.6,
+        "median_seconds_per_frame": 1.63
+      }
+    },
+    {
+      "quantisation": "Q5_K_M",
+      "ct": {
+        "node_f1": 0.614,
+        "edge_f1": 0.224,
+        "graph_f1": 0.419,
+        "validity_percent": 100.0,
+        "conformity_percent": 99.9,
+        "median_seconds_per_frame": 1.47
+      },
+      "json": {
+        "node_f1": 0.595,
+        "edge_f1": 0.207,
+        "graph_f1": 0.401,
+        "validity_percent": 99.9,
+        "conformity_percent": 99.8,
+        "median_seconds_per_frame": 1.57
+      }
+    },
+    {
+      "quantisation": "Q5_K_S",
+      "ct": {
+        "node_f1": 0.615,
+        "edge_f1": 0.225,
+        "graph_f1": 0.42,
+        "validity_percent": 100.0,
+        "conformity_percent": 99.9,
+        "median_seconds_per_frame": 1.37
+      },
+      "json": {
+        "node_f1": 0.593,
+        "edge_f1": 0.207,
+        "graph_f1": 0.4,
+        "validity_percent": 99.8,
+        "conformity_percent": 99.6,
+        "median_seconds_per_frame": 1.64
+      }
+    },
+    {
+      "quantisation": "Q4_K_M",
+      "ct": {
+        "node_f1": 0.609,
+        "edge_f1": 0.211,
+        "graph_f1": 0.41,
+        "validity_percent": 99.9,
+        "conformity_percent": 99.2,
+        "median_seconds_per_frame": 1.36
+      },
+      "json": {
+        "node_f1": 0.577,
+        "edge_f1": 0.197,
+        "graph_f1": 0.387,
+        "validity_percent": 99.5,
+        "conformity_percent": 99.1,
+        "median_seconds_per_frame": 1.64
+      }
+    },
+    {
+      "quantisation": "Q4_K_S",
+      "ct": {
+        "node_f1": 0.601,
+        "edge_f1": 0.207,
+        "graph_f1": 0.404,
+        "validity_percent": 100.0,
+        "conformity_percent": 99.0,
+        "median_seconds_per_frame": 1.34
+      },
+      "json": {
+        "node_f1": 0.567,
+        "edge_f1": 0.188,
+        "graph_f1": 0.377,
+        "validity_percent": 99.5,
+        "conformity_percent": 99.1,
+        "median_seconds_per_frame": 1.49
+      }
+    },
+    {
+      "quantisation": "IQ4_XS",
+      "ct": {
+        "node_f1": 0.617,
+        "edge_f1": 0.219,
+        "graph_f1": 0.418,
+        "validity_percent": 99.9,
+        "conformity_percent": 99.7,
+        "median_seconds_per_frame": 1.41
+      },
+      "json": {
+        "node_f1": 0.59,
+        "edge_f1": 0.201,
+        "graph_f1": 0.395,
+        "validity_percent": 99.8,
+        "conformity_percent": 99.6,
+        "median_seconds_per_frame": 1.53
+      }
+    },
+    {
+      "quantisation": "Q3_K_L",
+      "ct": {
+        "node_f1": 0.528,
+        "edge_f1": 0.12,
+        "graph_f1": 0.324,
+        "validity_percent": 98.9,
+        "conformity_percent": 98.6,
+        "median_seconds_per_frame": 1.5
+      },
+      "json": {
+        "node_f1": 0.493,
+        "edge_f1": 0.145,
+        "graph_f1": 0.319,
+        "validity_percent": 81.0,
+        "conformity_percent": 80.8,
+        "median_seconds_per_frame": 1.63
+      }
+    },
+    {
+      "quantisation": "Q3_K_M",
+      "ct": {
+        "node_f1": 0.479,
+        "edge_f1": 0.082,
+        "graph_f1": 0.281,
+        "validity_percent": 97.4,
+        "conformity_percent": 96.1,
+        "median_seconds_per_frame": 1.48
+      },
+      "json": {
+        "node_f1": 0.347,
+        "edge_f1": 0.095,
+        "graph_f1": 0.221,
+        "validity_percent": 55.7,
+        "conformity_percent": 55.3,
+        "median_seconds_per_frame": 1.97
+      }
+    },
+    {
+      "quantisation": "Q3_K_S",
+      "ct": {
+        "node_f1": 0.453,
+        "edge_f1": 0.075,
+        "graph_f1": 0.264,
+        "validity_percent": 94.0,
+        "conformity_percent": 92.8,
+        "median_seconds_per_frame": 1.54
+      },
+      "json": {
+        "node_f1": 0.517,
+        "edge_f1": 0.133,
+        "graph_f1": 0.325,
+        "validity_percent": 92.0,
+        "conformity_percent": 91.5,
+        "median_seconds_per_frame": 1.74
+      }
+    },
+    {
+      "quantisation": "Q2_K",
+      "ct": {
+        "node_f1": 0.0,
+        "edge_f1": 0.0,
+        "graph_f1": 0.0,
+        "validity_percent": 0.0,
+        "conformity_percent": 0.0,
+        "median_seconds_per_frame": 4.4
+      },
+      "json": {
+        "node_f1": 0.0,
+        "edge_f1": 0.0,
+        "graph_f1": 0.0,
+        "validity_percent": 0.0,
+        "conformity_percent": 0.0,
+        "median_seconds_per_frame": 4.73
+      }
+    }
+  ]
+}

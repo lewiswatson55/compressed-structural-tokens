@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the ACCV 2026 paper below."
+type: software
+title: "Compressed Structural Tokens"
+authors:
+  - family-names: Watson
+    given-names: Lewis
+  - family-names: Strathearn
+    given-names: Carl
+  - family-names: Yu
+    given-names: Yanchao
+repository-code: "https://github.com/lewiswatson55/compressed-structural-tokens"
+preferred-citation:
+  type: conference-paper
+  collection-title: "Asian Conference on Computer Vision (ACCV)"
+  title: "Compressed Structural Tokens: Quantisation-Robust Frame-to-Graph Generation with Small VLMs"
+  authors:
+    - family-names: Watson
+      given-names: Lewis
+    - family-names: Strathearn
+      given-names: Carl
+    - family-names: Yu
+      given-names: Yanchao
+  year: 2026
+  url: "https://github.com/lewiswatson55/compressed-structural-tokens"

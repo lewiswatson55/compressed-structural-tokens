@@ -1,0 +1,1 @@
+<|graph|><|nodes|><|node|><|id|>bowl1<|label|>mixing bowl<|bbox|>0.08 0.39 0.94 0.82<|conf|>0.85<|attrs|>appearance=white ceramic<|attrs|>size=large<|node|><|id|>countertop1<|label|>countertop<|bbox|>0.0 0.35 1.0 1.0<|conf|>0.9<|edges|><|edge|><|src|>bowl1<|pred|>on<|tgt|>countertop1<|end_graph|>

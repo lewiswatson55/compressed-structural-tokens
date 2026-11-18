@@ -1,0 +1,5 @@
+# Python deps for the aggregation step (stage 3).
+pandas>=2.0
+
+#   pip install "git+https://github.com/lewiswatson55/frame2kg-eval.git"
+
