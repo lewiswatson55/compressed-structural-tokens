@@ -9,7 +9,7 @@ Compressed Structural Tokens (CT) let a vision-language model describe objects a
 
 ## Graph serialisation
 
-The example encodes a mixing bowl on a countertop as two nodes and one directed edge. The [JSON graph](examples/graph.json) and its [CT serialisation](examples/graph.ct) show how the same relation is represented in each format.
+The example uses the illustrative scene graph from the ACCV talk: six objects and five directed relationships, including kitchen tongs touching chicken in a frying pan. It is adapted from a prediction for YouCook2 frame `JzU12Qf5FPg.0436`, not the full model output. Bounding boxes are expressed on a 0–1 scale. The [JSON graph](examples/graph.json) and its [CT serialisation](examples/graph.ct) show how the same relation is represented in each format.
 
 To generate the CT stream from the JSON file, run this from the repository root.
 

@@ -25,17 +25,11 @@ class OriginalGraphTokensTests(unittest.TestCase):
         expected = (ROOT / 'examples' / 'graph.ct').read_text().strip()
         self.assertEqual(graph_tokens.graph_to_token_string(self.graph), expected)
 
-    def test_parser_preserves_example_content_in_its_normalized_schema(self):
+    def test_parser_round_trips_example_to_original_json_schema(self):
         parsed = graph_tokens.parse_token_string((ROOT / 'examples' / 'graph.ct').read_text())
-        self.assertEqual(parsed, {
-            'nodes': [
-                {'id': 'bowl1', 'label': 'mixing bowl', 'bbox': '0.08 0.39 0.94 0.82',
-                 'conf': '0.85', 'attributes': {'appearance': 'white ceramic', 'size': 'large'}},
-                {'id': 'countertop1', 'label': 'countertop', 'bbox': '0.0 0.35 1.0 1.0',
-                 'conf': '0.9', 'attributes': {}},
-            ],
-            'edges': [{'source': 'bowl1', 'predicate': 'on', 'target': 'countertop1'}],
-        })
+        for node in parsed['nodes']:
+            node['location'] = ','.join(node.pop('bbox').split() + [node.pop('conf')])
+        self.assertEqual(parsed, self.graph)
 
     def test_emitted_vocabulary_has_fourteen_markers(self):
         stream = graph_tokens.graph_to_token_string(self.graph)
