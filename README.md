@@ -3,7 +3,7 @@
 **Quantisation-Robust Frame-to-Graph Generation with Small VLMs**  
 Lewis Watson, Carl Strathearn and Yanchao Yu · Edinburgh Napier University · ACCV 2026
 
-[Camera-ready paper](docs/papers/watson2026compressed.pdf) · [Supplementary material](docs/papers/watson2026compressed_supp.pdf) · [Reported results](results/README.md)
+[Published paper](https://openaccess.thecvf.com/content/ACCV2026/papers/Watson_Compressed_Structural_Tokens_Quantisation-Robust_Frame-to-Graph_Generation_with_Small_VLMs_ACCV_2026_paper.pdf) · [Supplementary material](docs/papers/watson2026compressed_supp.pdf) · [Reported results](results/README.md)
 
 Compressed Structural Tokens (CT) let a vision-language model describe objects and their relations using 14 learned markers. Labels, coordinates and predicates remain ordinary text. On 2,849 held-out Frame2KG-YC2 frames, Qwen3.5-2B reached **0.463 Graph F1 with CT** and **0.430 with JSON**. Edge F1 increased from 0.230 to 0.274 (Table 2).
 
